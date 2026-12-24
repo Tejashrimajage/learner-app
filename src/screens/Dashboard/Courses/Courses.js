@@ -462,12 +462,14 @@ const Courses = ({ route, CopilotStopped, customProp = null }) => {
                   {t('courses')}
                 </GlobalText>
               )} */}
-              <ContinueLearning
-                youthnet={youthnet}
-                t={t}
-                userId={userId}
-                key={refreshKeyInProgress}
-              />
+              {customProp !== 'forchildren' && (
+                <ContinueLearning
+                  youthnet={youthnet}
+                  t={t}
+                  userId={userId}
+                  key={refreshKeyInProgress}
+                />
+              )}
               {youthnet == true && interestContent == true ? (
                 <View>
                   <GlobalText
